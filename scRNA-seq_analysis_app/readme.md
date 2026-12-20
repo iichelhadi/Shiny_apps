@@ -125,7 +125,11 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+Original material in this repository is licensed under the MIT + NO CLAUDE License (MITNC-1.0). See [LICENSE](../LICENSE) for details.
+
+This license applies to original material for which the copyright holder has licensing rights; third-party materials remain subject to their respective licenses.
+
+Previously granted licenses remain unchanged.
 
 ## Citation
 
